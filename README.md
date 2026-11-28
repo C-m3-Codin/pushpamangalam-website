@@ -1,4 +1,4 @@
-# Pushpamangalam Gold & Diamonds — Multi-Version Website Repository
+dd# Pushpamangalam Gold & Diamonds — Multi-Version Website Repository
 
 This repository is structured for **GitHub Pages** so multiple website design versions (`v1/`, `v2/`, `v3/`, etc.) can be hosted side-by-side and shared cleanly with the client.
 
@@ -40,8 +40,16 @@ This repository is structured for **GitHub Pages** so multiple website design ve
 │   ├── js/config.js
 │   ├── js/main.js
 │   └── assets/images/
-└── v6/                 # Version 6: Same Seamless Layout + Enlarged Logo + Ultra-Modern High-Fashion Couture Model
+├── v6/                 # Version 6: Same Seamless Layout + Enlarged Logo + Ultra-Modern High-Fashion Couture Model
+│   ├── index.html
+│   ├── css/styles.css
+│   ├── js/config.js
+│   ├── js/main.js
+│   └── assets/images/
+└── v7/                 # Version 7: Enlarged Emblem Lockup, Modest Indian-Couture Model with Richer Ornaments, Boutique English, Certified Diamonds Only, Subtle Exchange Note, Count-Free Feedback & Full Local SEO
     ├── index.html
+    ├── robots.txt
+    ├── sitemap.xml
     ├── css/styles.css
     ├── js/config.js
     ├── js/main.js
