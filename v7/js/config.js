@@ -61,15 +61,15 @@ window.SITE_CONFIG = {
   // ==========================================================================
   mannancherryBranch: {
     title: "Mannancherry Legacy Branch",
-    address: "Mannancherry, Alappuzha, Kerala — 688538", // [EDIT DATA: Exact junction, building name & PIN]
+    address: "Ward 17, Mannancherry, Alappuzha, Kerala — 688538", // [EDIT DATA: Verify exact landmark & PIN]
     phoneDisplay: "+91 98XXX XXXXX", // [EDIT DATA: Mannancherry branch phone]
     phoneHref: "tel:+919800000000",  // [EDIT DATA: Mannancherry dial link]
     hours: "Mon – Sat, 10:00 AM – 8:00 PM", // [EDIT DATA: Mannancherry opening hours]
     note: "Our original family branch serving Alappuzha since 1991", // [EDIT DATA: Landmark / parking note]
     directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Mannancherry+Alappuzha+Kerala", // [EDIT DATA: Paste exact Mannancherry Google Maps link]
+      "https://maps.app.goo.gl/r91Kq3DZEE4zpHJD8?g_st=iw",
     mapEmbedUrl:
-      "https://maps.google.com/maps?q=Mannancherry%20Alappuzha%20Kerala&t=&z=15&ie=UTF8&iwloc=&output=embed", // [EDIT DATA: Paste Google Maps -> Share -> Embed src URL]
+      "https://maps.google.com/maps?q=Pushpamangalam+Jewellers,+Ward+17,+Mannanchery,+Keralam+688538&ftid=0x3b0886c4834cb735:0x6dcc1f40e8bf5ec8&t=&z=17&ie=UTF8&iwloc=B&output=embed",
   },
 
   // [EDIT DATA: Official Social Media Profile URLs]
