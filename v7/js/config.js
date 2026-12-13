@@ -44,15 +44,15 @@ window.SITE_CONFIG = {
   cherthalaShowroom: {
     title: "Cherthala Flagship Showroom",
     address:
-      "Opposite Devi Kshetram Municipal Complex, Cherthala, Kerala — 688524", // [EDIT DATA: Building name, street & PIN]
+      "Municipal Shopping Complex, Opposite Devi Kshetram, Chakkarakulam, Cherthala, Kerala — 688524", // [EDIT DATA: Verify building name, street & PIN]
     phoneDisplay: "+91 98XXX XXXXX", // [EDIT DATA: Cherthala showroom phone]
     phoneHref: "tel:+919800000000",  // [EDIT DATA: Cherthala dial link]
     hours: "Mon – Sat, 10:00 AM – 8:00 PM", // [EDIT DATA: Cherthala opening hours]
-    note: "Ample parking available near Municipal Complex", // [EDIT DATA: Landmark / parking note]
+    note: "Ample parking available near Municipal Shopping Complex", // [EDIT DATA: Landmark / parking note]
     directionsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Devi+Kshetram+Municipal+Complex+Cherthala+Kerala", // [EDIT DATA: Paste exact Cherthala Google Maps link]
+      "https://maps.app.goo.gl/VfV9QnZz3dstgo1N8?g_st=iw",
     mapEmbedUrl:
-      "https://maps.google.com/maps?q=Devi%20Kshetram%20Cherthala%20Kerala&t=&z=16&ie=UTF8&iwloc=&output=embed", // [EDIT DATA: Paste Google Maps -> Share -> Embed src URL]
+      "https://maps.google.com/maps?q=Pushpamangalam+Gold+%26+Diamonds,+Municipal+Shopping+Complex,+opposite+to+devi+kshetram,+Chakkarakulam,+Cherthala,+Keralam+688524&ftid=0x3b087d5c26f910c5:0xa131e7cf4909f9f8&t=&z=17&ie=UTF8&iwloc=B&output=embed",
   },
 
   // ==========================================================================
