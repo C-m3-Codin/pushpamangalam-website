@@ -25,13 +25,13 @@ window.SITE_CONFIG = {
   // [EDIT DATA: Primary Showroom Phone Number]
   // phoneDisplay = text shown on screen (e.g., "+91 98470 12345")
   // phoneHref    = clickable dial link with NO spaces (e.g., "tel:+919847012345")
-  phoneDisplay: "+91 98XXX XXXXX",
-  phoneHref: "tel:+919800000000",
+  phoneDisplay: "+91 77367 77036",
+  phoneHref: "tel:+917736777036",
 
   // [EDIT DATA: WhatsApp Business Number]
   // Format: Country code + 10-digit mobile number, DIGITS ONLY (no '+', no spaces)
   // Example: "919847012345"
-  whatsappNumber: "919800000000",
+  whatsappNumber: "919995310119",
 
   // [EDIT DATA: Default WhatsApp Greeting Message]
   whatsappDefaultMessage:

@@ -25,13 +25,13 @@ window.SITE_CONFIG = {
   // [EDIT DATA: Primary Showroom Phone Number (used in Header, Footer & Mobile Bar)]
   // phoneDisplay = text shown on screen (e.g., "+91 98470 12345")
   // phoneHref    = clickable dial link with NO spaces (e.g., "tel:+919847012345")
-  phoneDisplay: "+91 98XXX XXXXX",
-  phoneHref: "tel:+919800000000",
+  phoneDisplay: "+91 77367 77036",
+  phoneHref: "tel:+917736777036",
 
   // [EDIT DATA: WhatsApp Business Number]
   // Format: Country code + 10-digit mobile number, DIGITS ONLY (no '+', no spaces)
-  // Example: "919847012345"
-  whatsappNumber: "919800000000",
+  // Example: "919995310119"
+  whatsappNumber: "919995310119",
 
   // [EDIT DATA: Default WhatsApp Greeting Message]
   whatsappDefaultMessage:
@@ -45,8 +45,8 @@ window.SITE_CONFIG = {
     title: "Cherthala Flagship Showroom",
     address:
       "Municipal Shopping Complex, Opposite Devi Kshetram, Chakkarakulam, Cherthala, Kerala — 688524", // [EDIT DATA: Verify building name, street & PIN]
-    phoneDisplay: "+91 98XXX XXXXX", // [EDIT DATA: Cherthala showroom phone]
-    phoneHref: "tel:+919800000000",  // [EDIT DATA: Cherthala dial link]
+    phoneDisplay: "+91 77367 77036", // [EDIT DATA: Cherthala showroom phone]
+    phoneHref: "tel:+917736777036",  // [EDIT DATA: Cherthala dial link]
     hours: "Mon – Sat, 10:00 AM – 8:00 PM", // [EDIT DATA: Cherthala opening hours]
     note: "Ample parking available near Municipal Shopping Complex", // [EDIT DATA: Landmark / parking note]
     directionsUrl:
@@ -62,8 +62,8 @@ window.SITE_CONFIG = {
   mannancherryBranch: {
     title: "Mannancherry Legacy Branch",
     address: "Ward 17, Mannancherry, Alappuzha, Kerala — 688538", // [EDIT DATA: Verify exact landmark & PIN]
-    phoneDisplay: "+91 98XXX XXXXX", // [EDIT DATA: Mannancherry branch phone]
-    phoneHref: "tel:+919800000000",  // [EDIT DATA: Mannancherry dial link]
+    phoneDisplay: "+91 77367 77036", // [EDIT DATA: Mannancherry branch phone]
+    phoneHref: "tel:+917736777036",  // [EDIT DATA: Mannancherry dial link]
     hours: "Mon – Sat, 10:00 AM – 8:00 PM", // [EDIT DATA: Mannancherry opening hours]
     note: "Our original family branch serving Alappuzha since 1991", // [EDIT DATA: Landmark / parking note]
     directionsUrl:

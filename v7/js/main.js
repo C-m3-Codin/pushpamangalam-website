@@ -15,7 +15,7 @@
   const cfg = window.SITE_CONFIG || {};
 
   function buildWhatsAppUrl(customMessage) {
-    const number = (cfg.whatsappNumber || "919800000000").replace(/[^\d]/g, "");
+    const number = (cfg.whatsappNumber || "919995310119").replace(/[^\d]/g, "");
     const message =
       customMessage ||
       cfg.whatsappDefaultMessage ||
