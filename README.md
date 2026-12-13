@@ -1,95 +1,40 @@
-dd# Pushpamangalam Gold & Diamonds — Multi-Version Website Repository
+# Pushpamangalam Gold & Diamonds — Website Repository
 
-This repository is structured for **GitHub Pages** so multiple website design versions (`v1/`, `v2/`, `v3/`, etc.) can be hosted side-by-side and shared cleanly with the client.
+This repository hosts the live **Pushpamangalam Gold & Diamonds (By Saju Pattara & Sons)** website on **GitHub Pages**, with **Version 7 (`v7`)** set as the default landing page at `/` and all design versions (`v1`–`v7`) archived on an unlinked internal review URL.
 
 ## Folder Structure
 
 ```text
 .
-├── index.html          # Branded Version Selector Hub (links to all live versions)
-├── .nojekyll           # Disables Jekyll so static folders serve cleanly on GitHub Pages
+├── index.html                  # Default Live Landing Page (serves Version 7 directly with full local SEO)
+├── robots.txt                  # SEO crawl rules (indexes main landing page, blocks unlisted review routes)
+├── sitemap.xml                 # XML sitemap for search engines
+├── .nojekyll                   # Disables Jekyll so static folders serve cleanly on GitHub Pages
 ├── .gitignore
 ├── README.md
-├── v1/                 # Version 1: Warm Ivory, Soft Alabaster & Deep Burgundy Heritage Luxury
-│   ├── index.html
-│   ├── css/styles.css
-│   ├── js/config.js    # Edit phone, WhatsApp, addresses & social links here
-│   ├── js/main.js
-│   └── assets/images/
-├── v2/                 # Version 2: Pearl Ivory, Royal Peacock Teal (#145B5F) & Champagne Gold
-│   ├── index.html
-│   ├── css/styles.css
-│   ├── js/config.js
-│   ├── js/main.js
-│   └── assets/images/
-├── v3/                 # Version 3: High-Fashion Editorial Minimalism (White, Linen, Wine Burgundy & Bodoni Moda)
-│   ├── index.html
-│   ├── css/styles.css
-│   ├── js/config.js
-│   ├── js/main.js
-│   └── assets/images/
-├── v4/                 # Version 4: v1 Base + Full-Viewport Landscape Split Hero (Logo + Model), v3 Glass Tag/Watermark Layer, No Store Photos
-│   ├── index.html
-│   ├── css/styles.css
-│   ├── js/config.js
-│   ├── js/main.js
-│   └── assets/images/
-├── v5/                 # Version 5: Sketch-Matched Seamless Landscape Hero (Unboxed Logo + Writings + CTAs + 2 Locations | Modern-Heritage Model)
-│   ├── index.html
-│   ├── css/styles.css
-│   ├── js/config.js
-│   ├── js/main.js
-│   └── assets/images/
-├── v6/                 # Version 6: Same Seamless Layout + Enlarged Logo + Ultra-Modern High-Fashion Couture Model
-│   ├── index.html
-│   ├── css/styles.css
-│   ├── js/config.js
-│   ├── js/main.js
-│   └── assets/images/
-└── v7/                 # Version 7: Enlarged Emblem Lockup, Modest Indian-Couture Model with Richer Ornaments, Boutique English, Certified Diamonds Only, Subtle Exchange Note, Count-Free Feedback & Full Local SEO
+├── previews-k9x4m7q2/          # Unlinked Internal Versions Listing Page (noindex, nofollow — v1 to v7)
+├── v1/ ... v6/                 # Archived earlier design concepts
+└── v7/                         # Version 7 (Live Default): Enlarged Golden Emblem, Modest Modern-Indian Model, Certified Diamonds, Local Kerala SEO
     ├── index.html
-    ├── robots.txt
-    ├── sitemap.xml
     ├── css/styles.css
-    ├── js/config.js
+    ├── js/config.js            # Edit phone, WhatsApp, addresses, hours & social links here
     ├── js/main.js
     └── assets/images/
 ```
 
-## Live URLs Once Deployed on GitHub Pages
+## Live URLs on GitHub Pages
 
-After pushing to GitHub (`https://github.com/<your-username>/<repo-name>`):
-- **Design Preview Hub (All Versions):** `https://<your-username>.github.io/<repo-name>/`
-- **Version 1 Direct Link:** `https://<your-username>.github.io/<repo-name>/v1/`
-- **Future Version 2 Direct Link:** `https://<your-username>.github.io/<repo-name>/v2/`
-
-## How to Publish to GitHub Pages
-
-1. Create a new repository on GitHub (e.g., `pushpamangalam-website`).
-2. Push this local Git repo:
-   ```bash
-   git remote add origin https://github.com/<your-username>/<repo-name>.git
-   git push -u origin main
-   ```
-3. On GitHub, go to **Settings → Pages**:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main` and folder `/ (root)`
-   - Click **Save** — GitHub Pages will publish your site within ~1 minute.
+- **Default Landing Page (v7):** `https://c-m3-codin.github.io/pushpamangalam-website/`
+- **Unlinked All-Versions Listing Page (Internal Only):** `https://c-m3-codin.github.io/pushpamangalam-website/previews-k9x4m7q2/`
 
 ## How to Replace Placeholder Data with Real Data
 
-Every editable data point across **`v1`**, **`v2`**, and **`v3`** is tagged with **`[EDIT DATA`** so you can press `Ctrl+Shift+F` in VS Code (or any code editor) and jump straight to every item:
+Every editable data point across the site is tagged with **`[EDIT DATA`** so you can press `Ctrl+Shift+F` in VS Code (or any editor) and jump straight to every item:
 
 | Data Point | Where to Edit | Notes |
 | --- | --- | --- |
-| **Phone, WhatsApp, Addresses, PINs, Store Hours, Google Rating/Count, Social URLs** | `v1/js/config.js`, `v2/js/config.js`, `v3/js/config.js` | Single-source config — automatically updates header, hero, collection WhatsApp links, reviews summary, visit card, footer, and mobile bar |
-| **Google Maps Embed Pin** | `v*/index.html` (`[EDIT DATA: Google Maps Embed Iframe URL]`) | Copy the `src` URL from Google Maps → Share → Embed a map |
-| **Customer Testimonials** | `v*/index.html` (`[EDIT DATA: Testimonial ...]`) | Update quote text, reviewer initials, name, and city |
-| **About Us Story & Stats** | `v*/index.html` (`[EDIT DATA: About Us ...]`) | Update milestones, founding year, and showroom captions |
-| **Product & Showroom Photos** | `v*/assets/images/` | Swap files keeping the same filename (`hero-bridal.jpg`, `cat-*.jpg`, `showroom-*.jpg`) |
-
-## Adding a New Version (`v2`, `v3`, ...)
-
-1. Copy `v1/` to `v2/` (or create a fresh `v2/` folder with its own `index.html`, `css/`, `js/`, and `assets/`).
-2. Add a card linking to `v2/index.html` in the root `index.html` preview hub.
-3. Commit and push to `main` — both `/v1/` and `/v2/` will stay live simultaneously for side-by-side client review.
+| **Phone, WhatsApp, Addresses, PINs, Store Hours, Google Rating/Count, Social URLs** | `v7/js/config.js` | Single-source config — automatically updates header, hero, collection WhatsApp links, reviews summary, visit card, footer, and mobile bar |
+| **SEO Meta Tags & Local JSON-LD Schema** | `index.html` & `v7/index.html` (`[EDIT DATA: SEO ...]`) | Update canonical URL, telephone, PIN codes, and social links when going live on your custom domain |
+| **Google Maps Embed Pin** | `index.html` & `v7/index.html` (`[EDIT DATA: Google Maps Embed Iframe URL]`) | Copy the `src` URL from Google Maps → Share → Embed a map |
+| **Customer Testimonials** | `index.html` & `v7/index.html` (`[EDIT DATA: Testimonial ...]`) | Update quote text, reviewer initials, name, and city |
+| **Product & Hero Photos** | `v7/assets/images/` | Swap files keeping the same filename (`hero-model-v7.jpg`, `cat-*.jpg`) |

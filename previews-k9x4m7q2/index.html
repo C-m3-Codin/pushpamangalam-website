@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Pushpamangalam Gold &amp; Diamonds — All Design Versions (Internal Review)</title>
+  <link rel="icon" type="image/png" href="../v7/assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-ivory: #FAF7F2;
+      --bg-white: #FFFFFF;
+      --gold: #C5A059;
+      --gold-dark: #9E7B38;
+      --divider: #E5D3B3;
+      --burgundy: #6B1D2F;
+      --burgundy-hover: #531423;
+      --text: #2A2421;
+      --muted: #6A5E56;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-ivory);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 4rem;
+      flex: 1;
+    }
+
+    .hub-header {
+      text-align: center;
+      padding-bottom: 2.5rem;
+      margin-bottom: 2.75rem;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .hub-logo {
+      height: 112px;
+      width: auto;
+      margin: 0 auto 1.4rem;
+      display: block;
+    }
+
+    .hub-eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 0.55rem;
+    }
+
+    .hub-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      color: var(--burgundy);
+      margin-bottom: 0.65rem;
+    }
+
+    .hub-subtitle {
+      color: var(--muted);
+      max-width: 580px;
+      margin: 0 auto;
+      font-size: 0.96rem;
+    }
+
+    .versions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem;
+    }
+
+    @media (max-width: 720px) {
+      .versions-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .version-card {
+      background: var(--bg-white);
+      border: 1px solid var(--divider);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 28px rgba(42, 36, 33, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .version-card--featured {
+      grid-column: 1 / -1;
+      border: 1.5px solid var(--gold);
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+    }
+
+    @media (max-width: 780px) {
+      .version-card--featured {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .version-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: 0 16px 36px rgba(107, 29, 47, 0.1);
+    }
+
+    .version-thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #F5EFE6;
+    }
+
+    .version-card--featured .version-thumb {
+      aspect-ratio: auto;
+      min-height: 300px;
+    }
+
+    .version-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .version-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--burgundy);
+      border: 1px solid var(--divider);
+      border-radius: 999px;
+      padding: 0.28rem 0.85rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .version-badge--live {
+      background: var(--burgundy);
+      color: #FFFFFF;
+      border-color: var(--burgundy);
+    }
+
+    .version-body {
+      padding: 1.5rem 1.6rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 0.8rem;
+      justify-content: center;
+    }
+
+    .version-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.35rem;
+      color: var(--burgundy);
+    }
+
+    .version-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .swatches {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding-top: 0.25rem;
+    }
+
+    .swatch {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid rgba(42, 36, 33, 0.16);
+    }
+
+    .swatch-label {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-left: 0.35rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 0.5rem;
+    }
+
+    .version-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.82rem 1.35rem;
+      border-radius: 999px;
+      background: var(--burgundy);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      flex: 1;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .version-btn:hover {
+      background: var(--burgundy-hover);
+      transform: translateY(-1px);
+    }
+
+    .version-btn--outline {
+      background: transparent;
+      color: var(--burgundy);
+      border: 1.5px solid var(--divider);
+    }
+
+    .version-btn--outline:hover {
+      background: var(--bg-ivory);
+      border-color: var(--gold);
+    }
+
+    .hub-footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--divider);
+      background: #F3ECE2;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hub-header">
+      <img
+        src="../v7/assets/images/logo-full-light.png"
+        alt="Pushpamangalam Gold &amp; Diamonds — By Saju Pattara &amp; Sons"
+        class="hub-logo"
+      />
+      <span class="hub-eyebrow">Unlisted Internal Review Page</span>
+      <h1 class="hub-title">Website Design Versions (v1 – v7)</h1>
+      <p class="hub-subtitle">
+        <strong>Version 7 (v7)</strong> is currently set as the default live landing page at the root URL. Compare all archived concepts below.
+      </p>
+    </header>
+
+    <section class="versions-grid" aria-label="Website Design Versions">
+
+      <!-- VERSION 7 (LIVE DEFAULT) -->
+      <article class="version-card version-card--featured">
+        <div class="version-thumb">
+          <img
+            src="../v7/assets/images/hero-model-v7.jpg"
+            alt="Version 7 Preview — Live Default Landing Page"
+            style="object-position: center 15%;"
+          />
+          <span class="version-badge version-badge--live">Version 7 &bull; Live Default</span>
+        </div>
+        <div class="version-body">
+          <h2 class="version-title">Refined Modern-Indian Flagship (Live Default)</h2>
+          <p class="version-desc">
+            Prominent enlarged golden crest emblem + brand name, graceful modern-Indian model with modest styling and rich gold &amp; diamond ornaments, easy refined English, Certified Diamonds only, subtle Old Gold Exchange mention, and full local Kerala SEO + JSON-LD schema.
+          </p>
+          <div class="swatches" aria-label="Color palette">
+            <span class="swatch" style="background:#FAF7F2;" title="Warm Ivory #FAF7F2"></span>
+            <span class="swatch" style="background:#6B1D2F;" title="Deep Burgundy #6B1D2F"></span>
+            <span class="swatch" style="background:#C5A059;" title="Antique Gold #C5A059"></span>
+            <span class="swatch-label">Ivory &bull; Burgundy &bull; Gold</span>
+          </div>
+          <div class="btn-row">
+            <a href="../index.html" class="version-btn">Open Live Landing Page →</a>
+            <a href="../v7/index.html" class="version-btn version-btn--outline">Open /v7/ Direct</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- VERSION 6 -->
+      <article class="version-card">
+        <div class="version-thumb">
+          <img src="../v6/assets/images/hero-model-couture.jpg" alt="Version 6 Preview" style="object-position: center 15%;" />
+          <span class="version-badge">Version 6 &bull; v6</span>
+        </div>
+        <div class="version-body">
+          <h2 class="version-title">Ultra-Modern Couture Glam</h2>
+          <p class="version-desc">
+            Sketch-matched seamless layout with enlarged brand lockup and bold Vogue-style strapless couture portrait.
+          </p>
+          <a href="../v6/index.html" class="version-btn">Open v6 Preview →</a>
+        </div>
+      </article>
+
+      <!-- VERSION 5 -->
+      <article class="version-card">
+        <div class="version-thumb">
+          <img src="../v5/assets/images/hero-model-modern.jpg" alt="Version 5 Preview" style="object-position: center 15%;" />
+          <span class="version-badge">Version 5 &bull; v5</span>
+        </div>
+        <div class="version-body">
+          <h2 class="version-title">Seamless Editorial &amp; Modern Mix</h2>
+          <p class="version-desc">
+            Unified warm ivory canvas matching the hand-drawn sketch with stacked branch pins and modern-heritage saree portrait.
+          </p>
+          <a href="../v5/index.html" class="version-btn">Open v5 Preview →</a>
+        </div>
+      </article>
+
+      <!-- VERSION 4 -->
+      <article class="version-card">
+        <div class="version-thumb">
+          <img src="../v4/assets/images/hero-model.jpg" alt="Version 4 Preview" style="object-position: center 18%;" />
+          <span class="version-badge">Version 4 &bull; v4</span>
+        </div>
+        <div class="version-body">
+          <h2 class="version-title">Full-Screen Brand &amp; Traditional Split</h2>
+          <p class="version-desc">
+            v1 base with 50/50 split first page, framed logo spotlight, traditional Kerala kasavu model, and v3 glass tag layer.
+          </p>
+          <a href="../v4/index.html" class="version-btn">Open v4 Preview →</a>
+        </div>
+      </article>
+
+      <!-- VERSION 3 -->
+      <article class="version-card">
+        <div class="version-thumb">
+          <img src="../v3/assets/images/showroom-bridal.jpg" alt="Version 3 Preview" />
+          <span class="version-badge" style="color:#5A1424;">Version 3 &bull; v3</span>
+        </div>
+        <div class="version-body">
+          <h2 class="version-title" style="color:#5A1424;">High-Fashion Editorial Minimalism</h2>
+          <p class="version-desc">
+            Pure white &amp; soft linen lookbook with centered logo header, panoramic hero, Bodoni Moda serif, Bento grid &amp; floating dock.
+          </p>
+          <a href="../v3/index.html" class="version-btn" style="background:#5A1424;">Open v3 Preview →</a>
+        </div>
+      </article>
+
+      <!-- VERSION 2 -->
+      <article class="version-card">
+        <div class="version-thumb">
+          <img src="../v2/assets/images/showroom-exterior.jpg" alt="Version 2 Preview" />
+          <span class="version-badge" style="color:#145B5F;">Version 2 &bull; v2</span>
+        </div>
+        <div class="version-body">
+          <h2 class="version-title" style="color:#145B5F;">Peacock Teal &amp; Champagne Gold</h2>
+          <p class="version-desc">
+            Logo-matched Royal Peacock Teal paired with Pearl Ivory, Cormorant Garamond serif, and arched Kerala frames.
+          </p>
+          <a href="../v2/index.html" class="version-btn" style="background:#145B5F;">Open v2 Preview →</a>
+        </div>
+      </article>
+
+      <!-- VERSION 1 -->
+      <article class="version-card">
+        <div class="version-thumb">
+          <img src="../v1/assets/images/hero-bridal.jpg" alt="Version 1 Preview" />
+          <span class="version-badge">Version 1 &bull; v1</span>
+        </div>
+        <div class="version-body">
+          <h2 class="version-title">Ivory &amp; Burgundy Heritage Luxury</h2>
+          <p class="version-desc">
+            Original warm ivory &amp; deep burgundy split editorial layout with bridal jewellery still-life and showroom bento gallery.
+          </p>
+          <a href="../v1/index.html" class="version-btn">Open v1 Preview →</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="hub-footer">
+    Pushpamangalam Gold &amp; Diamonds (By Saju Pattara &amp; Sons) &bull; Unlisted Version Archive
+  </footer>
+</body>
+</html>
