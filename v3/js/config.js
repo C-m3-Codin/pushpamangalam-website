@@ -68,8 +68,8 @@ window.SITE_CONFIG = {
 
   // [EDIT DATA: Official Social Media Profile URLs]
   social: {
-    instagram: "https://instagram.com/pushpamangalamgold", // [EDIT DATA: Real Instagram URL]
-    facebook: "https://facebook.com/pushpamangalamgold",   // [EDIT DATA: Real Facebook URL]
+    instagram: "https://www.instagram.com/pushpamangalam_jewellers/", // [EDIT DATA: Real Instagram URL]
+    facebook: "https://www.facebook.com/profile.php?id=61596667259160",   // [EDIT DATA: Real Facebook URL]
     youtube: "https://youtube.com/@pushpamangalamgold",    // [EDIT DATA: Real YouTube URL]
   },
 };
