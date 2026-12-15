@@ -6,3 +6,5 @@ desktop.ini
 *.swo
 .vscode/
 .idea/
+.wrangler/
+Screenshot*.png

@@ -1,0 +1,12 @@
+# Exclude repository metadata and non-site files from Cloudflare static asset uploads
+.git
+.git/**
+.gitignore
+.assetsignore
+.nojekyll
+.wrangler
+.wrangler/**
+wrangler.jsonc
+wrangler.toml
+README.md
+Screenshot*.png
